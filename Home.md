@@ -1,8 +1,8 @@
 Welcome to the mncrft wiki!
 
 - [[FlowerGarden]]
-- [[BuildHouse]]
- - [[BuildHouse2]] ... 中級向け 
+- [[BuildHouse]]   
+   - [[BuildHouse2]] ... 中級向け 
 ***
 
 ↓は中級向け
