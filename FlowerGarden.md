@@ -33,7 +33,7 @@
 
 `/setblock ~0 ~0 ~0 poppy`
 
-`/SETBLOCK ~0 ~0 ~0 poppy`
+`/SETBLOCK ~0 ~0 ~0 POPPY`
 
 
 ### 💡 ポイント
